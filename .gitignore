@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.map
+*.hex
+*.lst
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
